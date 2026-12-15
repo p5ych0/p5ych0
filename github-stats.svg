@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="866" height="304" viewBox="0 0 866 304" role="img" aria-labelledby="title desc">
+<title id="title">Most Used Languages</title>
+<desc id="desc">27 repositories · 6,740 source files · 15 languages. Public and private repositories, all contributors. Code size by language in bytes. PHP 39.63%, TypeScript 34.66%, Shell 9.55%, JavaScript 8.05%, Go 3.27%, CSS 2.48%, Python 1.24%, HTML 0.76%, QML 0.09%, Dockerfile 0.08%, Twig 0.07%, Makefile 0.05%, CoffeeScript 0.05%, EJS 0.01%, Ruby &lt;0.01%.</desc>
+<style>
+         text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Liberation Sans",Arial,sans-serif}
+         .card{fill:#fff;stroke:#d1d9e0}
+         .heading{fill:#0969da}
+         .text{fill:#1f2328}
+         .sub{fill:#59636e}
+         .dot{stroke:#1f2328;stroke-opacity:0.13}
+         .split{stroke:#fff}
+         @media (prefers-color-scheme: dark){
+          .card{fill:#0d1117;stroke:#3d444d}
+          .heading{fill:#58a6ff}
+          .text{fill:#e6edf3}
+          .sub{fill:#a0abb7}
+          .dot{stroke:#fff;stroke-opacity:0.19}
+          .split{stroke:#0d1117}
+         }
+         </style>
+<rect class="card" x="1" y="1" width="864" height="302" rx="13" stroke-width="1.5"/>
+<clipPath id="rounded"><rect x="30" y="84" width="806" height="15" rx="7.5"/></clipPath>
+<text class="heading" x="30" y="38" text-anchor="start" font-size="25" font-weight="700">Most Used Languages</text>
+<text class="sub" x="836" y="37" text-anchor="end" font-size="16" font-weight="400">15 Dec 2026</text>
+<text class="sub" x="30" y="65" text-anchor="start" font-size="17" font-weight="400">27 repositories · 6,740 source files · 15 languages</text>
+<g clip-path="url(#rounded)">
+<rect x="30.000000" y="84" width="319.436242" height="15" fill="#4F5D95"/>
+<rect x="349.436242" y="84" width="279.391391" height="15" fill="#3178c6"/>
+<rect x="628.827633" y="84" width="76.989065" height="15" fill="#89e051"/>
+<rect x="705.816698" y="84" width="64.848473" height="15" fill="#f1e05a"/>
+<rect x="770.665171" y="84" width="26.351447" height="15" fill="#00ADD8"/>
+<rect x="797.016618" y="84" width="20.010375" height="15" fill="#663399"/>
+<rect x="817.026992" y="84" width="9.960233" height="15" fill="#3572A5"/>
+<rect x="826.987226" y="84" width="6.151879" height="15" fill="#e34c26"/>
+<rect x="833.139104" y="84" width="0.744417" height="15" fill="#44a51c"/>
+<rect x="833.883521" y="84" width="0.675650" height="15" fill="#384d54"/>
+<rect x="834.559171" y="84" width="0.571078" height="15" fill="#c1d026"/>
+<rect x="835.130249" y="84" width="0.390548" height="15" fill="#427819"/>
+<rect x="835.520796" y="84" width="0.382262" height="15" fill="#244776"/>
+<rect x="835.903059" y="84" width="0.093743" height="15" fill="#a91e50"/>
+<rect x="835.996801" y="84" width="0.003199" height="15" fill="#701516"/>
+<path class="split" d="M349.43624 84v15" stroke-width="1.8"/>
+<path class="split" d="M628.82763 84v15" stroke-width="1.8"/>
+<path class="split" d="M705.81670 84v15" stroke-width="1.8"/>
+<path class="split" d="M770.66517 84v15" stroke-width="1.8"/>
+<path class="split" d="M797.01662 84v15" stroke-width="1.8"/>
+<path class="split" d="M817.02699 84v15" stroke-width="1.8"/>
+<path class="split" d="M826.98723 84v15" stroke-width="1.8"/>
+</g>
+<circle class="dot" cx="37" cy="129" r="6.5" fill="#4F5D95"/>
+<text class="text" x="53" y="135" text-anchor="start" font-size="18" font-weight="600">PHP</text>
+<text class="sub" x="275" y="135" text-anchor="end" font-size="17" font-weight="400">39.63%</text>
+<circle class="dot" cx="37" cy="165" r="6.5" fill="#3178c6"/>
+<text class="text" x="53" y="171" text-anchor="start" font-size="18" font-weight="600">TypeScript</text>
+<text class="sub" x="275" y="171" text-anchor="end" font-size="17" font-weight="400">34.66%</text>
+<circle class="dot" cx="37" cy="201" r="6.5" fill="#89e051"/>
+<text class="text" x="53" y="207" text-anchor="start" font-size="18" font-weight="600">Shell</text>
+<text class="sub" x="275" y="207" text-anchor="end" font-size="17" font-weight="400">9.55%</text>
+<circle class="dot" cx="37" cy="237" r="6.5" fill="#f1e05a"/>
+<text class="text" x="53" y="243" text-anchor="start" font-size="18" font-weight="600">JavaScript</text>
+<text class="sub" x="275" y="243" text-anchor="end" font-size="17" font-weight="400">8.05%</text>
+<circle class="dot" cx="37" cy="273" r="6.5" fill="#00ADD8"/>
+<text class="text" x="53" y="279" text-anchor="start" font-size="18" font-weight="600">Go</text>
+<text class="sub" x="275" y="279" text-anchor="end" font-size="17" font-weight="400">3.27%</text>
+<circle class="dot" cx="317" cy="129" r="6.5" fill="#663399"/>
+<text class="text" x="333" y="135" text-anchor="start" font-size="18" font-weight="600">CSS</text>
+<text class="sub" x="555" y="135" text-anchor="end" font-size="17" font-weight="400">2.48%</text>
+<circle class="dot" cx="317" cy="165" r="6.5" fill="#3572A5"/>
+<text class="text" x="333" y="171" text-anchor="start" font-size="18" font-weight="600">Python</text>
+<text class="sub" x="555" y="171" text-anchor="end" font-size="17" font-weight="400">1.24%</text>
+<circle class="dot" cx="317" cy="201" r="6.5" fill="#e34c26"/>
+<text class="text" x="333" y="207" text-anchor="start" font-size="18" font-weight="600">HTML</text>
+<text class="sub" x="555" y="207" text-anchor="end" font-size="17" font-weight="400">0.76%</text>
+<circle class="dot" cx="317" cy="237" r="6.5" fill="#44a51c"/>
+<text class="text" x="333" y="243" text-anchor="start" font-size="18" font-weight="600">QML</text>
+<text class="sub" x="555" y="243" text-anchor="end" font-size="17" font-weight="400">0.09%</text>
+<circle class="dot" cx="317" cy="273" r="6.5" fill="#384d54"/>
+<text class="text" x="333" y="279" text-anchor="start" font-size="18" font-weight="600">Dockerfile</text>
+<text class="sub" x="555" y="279" text-anchor="end" font-size="17" font-weight="400">0.08%</text>
+<circle class="dot" cx="597" cy="129" r="6.5" fill="#c1d026"/>
+<text class="text" x="613" y="135" text-anchor="start" font-size="18" font-weight="600">Twig</text>
+<text class="sub" x="835" y="135" text-anchor="end" font-size="17" font-weight="400">0.07%</text>
+<circle class="dot" cx="597" cy="165" r="6.5" fill="#427819"/>
+<text class="text" x="613" y="171" text-anchor="start" font-size="18" font-weight="600">Makefile</text>
+<text class="sub" x="835" y="171" text-anchor="end" font-size="17" font-weight="400">0.05%</text>
+<circle class="dot" cx="597" cy="201" r="6.5" fill="#244776"/>
+<text class="text" x="613" y="207" text-anchor="start" font-size="18" font-weight="600">CoffeeScript</text>
+<text class="sub" x="835" y="207" text-anchor="end" font-size="17" font-weight="400">0.05%</text>
+<circle class="dot" cx="597" cy="237" r="6.5" fill="#a91e50"/>
+<text class="text" x="613" y="243" text-anchor="start" font-size="18" font-weight="600">EJS</text>
+<text class="sub" x="835" y="243" text-anchor="end" font-size="17" font-weight="400">0.01%</text>
+<circle class="dot" cx="597" cy="273" r="6.5" fill="#701516"/>
+<text class="text" x="613" y="279" text-anchor="start" font-size="18" font-weight="600">Ruby</text>
+<text class="sub" x="835" y="279" text-anchor="end" font-size="17" font-weight="400">&lt;0.01%</text>
+</svg>
