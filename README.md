@@ -50,7 +50,8 @@ Human agency and solidarity inform my approach to automation. I assess its impac
 ### Board Chair (Peremohy 47 Homeowners Association)
 *Oct 2021 - Present · Part-time*
 
-- Chair the board in Zhytomyr, oversee budgets and contractors, and implement co-owners’ decisions. **Presented a 17-month budget report covering five designated funds** and coordinated emergency roof repairs, two lift repairs and maintenance of drainage and electrical systems.
+- Prepare **budgets and financial reports**, organise general meetings of co-owners and ensure their decisions are carried out.
+- Respond to residents’ concerns and coordinate **routine maintenance and emergency repairs** to keep the building safe and comfortable.
 
 ### Senior Software Engineer / Architect (Freelance)
 *Jan 2021 - Jun 2022 · Full-time*
