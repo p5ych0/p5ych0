@@ -31,7 +31,7 @@ Human agency and solidarity inform my approach to automation. I assess its impac
 ## 💼 Employment History
 
 ### Software Engineer & Solutions Architect | OK FUND (Omriyana Kraina)
-*2025 - Present*
+*Sep 2025 - Present · Full-time*
 
 - Sole developer of both platforms, from domain analysis and architecture to deployment.
 - **[Pulse](https://pulse.org.ua/)** · Designed an offline-first humanitarian aid system. Implemented AI extraction of structured data from invoices, receipts, delivery notes, handover forms, bank statements and identity documents. Converted contact details from images into database records.
@@ -42,20 +42,25 @@ Human agency and solidarity inform my approach to automation. I assess its impac
 
   **Calibrated the AI spam classifier** on 90 labelled test inputs. At the selected threshold, it detected 36 of 37 spam cases and rejected none of the 45 genuine entries.
 
-### Humanitarian Logistics Volunteer (Ukraine)
-*2022 - Present*
+### Humanitarian Logistics Volunteer | OK FUND (Omriyana Kraina)
+*Jul 2022 - Present · Volunteer*
 
 - Coordinate aid deliveries to frontline communities in Ukraine. **Travelled more than 300,000 km on humanitarian missions.** Defined requirements for offline inventory tracking and handover records in Pulse.
 
-### Senior Software Engineer / Architect (Freelance, Part-time)
-*Jan 2021 - Jun 2022*
+### Board Chair (Peremohy 47 Homeowners Association)
+*Oct 2021 - Present · Part-time*
+
+- Chair the board in Zhytomyr, oversee budgets and contractors, and implement co-owners’ decisions. **Presented a 17-month budget report covering five designated funds** and coordinated emergency roof repairs, two lift repairs and maintenance of drainage and electrical systems.
+
+### Senior Software Engineer / Architect (Freelance)
+*Jan 2021 - Jun 2022 · Full-time*
 
 - Developed Laravel web interfaces for **BlackCart**, a retail platform supporting home trials before payment, and **Shifter**, a proxy service used to monitor prices and availability across regional markets.
 - **Resolved application defects and security issues** in both products. Adapted JavaScript event handlers and database queries to support changes to Laravel views.
 - **Technologies** · PHP, Laravel, JavaScript, PostgreSQL, MySQL, Redis, OpenResty, Docker
 
 ### Lead Software Architect (Avant-Garde IT Solutions)
-*Feb 2019 - Jan 2021*
+*Feb 2019 - Jan 2021 · Full-time*
 
 - **Rebuilt the public website for Khelo365**, an Indian online poker platform with **1M+ active users**. Implemented the site in October CMS for customer acquisition campaigns while maintaining the existing PHP application.
 - **Moved long-running operations to asynchronous job queues**, removing the need for HTTP requests to wait for background processing to complete.
@@ -63,7 +68,7 @@ Human agency and solidarity inform my approach to automation. I assess its impac
 - **Technologies** · PHP, Laravel, October CMS, PostgreSQL, Redis, OpenResty, Docker
 
 ### Senior Software Engineer, Tech Lead (PROBEGIN B.V.)
-*Oct 2016 - Dec 2018*
+*Oct 2016 - Dec 2018 · Full-time*
 
 - Led engineering for **FleXentral**, a workforce marketplace combining recruitment, contracting and payments. Defined microservice boundaries by business function and designed the deployment infrastructure.
 - Developed contract and payment services for **Grain**, a fintech platform. Implemented application logic in Node.js and Express, with MongoDB for persistence and Redis for background processing.
@@ -71,41 +76,41 @@ Human agency and solidarity inform my approach to automation. I assess its impac
 - **Technologies** · PHP, Laravel, React, PostgreSQL, Node.js, Express, MongoDB, Redis, Solidity, PHPUnit, Jest, CircleCI
 
 ### Software Engineer (EPAM Systems)
-*Nov 2015 - Jul 2016*
+*Nov 2015 - Jul 2016 · Full-time*
 
 - Maintained the PHP application for **Privalia**, a Spanish e-commerce platform for time-limited fashion sales across Europe.
 - **Restored storefront functionality** by reproducing defects, analysing execution paths and correcting errors in PHP application logic and MySQL queries.
 
 ### Software Engineer (Scalr)
-*Jun 2015 - Oct 2015*
+*Jun 2015 - Oct 2015 · Full-time*
 
 - Developed PHP components for **Scalr**, a unified management console for applications deployed across public and private clouds. **Optimised MySQL data access** in existing application components.
 
 ### Technical Support Team Lead (Jelastic)
-*Dec 2013 - May 2015*
+*Dec 2013 - May 2015 · Full-time*
 
 - Led technical support for a cloud application platform. Trained customers in deployment and scaling, distinguished configuration errors from software defects and supplied engineering teams with reproducible test cases.
 - **Automated the collection and visualisation of service metrics** using Bash and Perl scripts to generate charts from operational data for technical presentations.
 
 ### Solution Architect, Senior Developer (AAASC LLC)
-*Jun 2011 - Mar 2013*
+*Jun 2011 - Mar 2013 · Full-time*
 
 - Designed the architecture of **DealerToolBX**, an advertising platform with **1M+ active users**. Defined scaling requirements and operating cost constraints with the CEO.
 - **Enabled bulk imports, exports and statistical aggregation under high load.** Automated deployment, implemented security standards and mentored a junior engineer.
 - **Technologies** · PHP, MariaDB, Nginx
 
 ### Senior Developer, Team Lead (Honishi)
-*Jun 2010 - Mar 2011*
+*Jun 2010 - Mar 2011 · Full-time*
 
 - **Designed the architecture of Honishi**, a personal finance application for managing assets and savings. Led a two-person team implementing the PHP backend, jQuery interface and MySQL persistence layer.
 
 ### PHP Developer (Freelance)
-*Feb 2009 - Dec 2014*
+*Feb 2009 - Dec 2014 · Full-time*
 
 - Developed and deployed PHP applications on Linux with Apache and Nginx. **Automated recurring data processing with Perl scripts** and administered MySQL and PostgreSQL databases.
 
 ### Senior QA Engineer (oDesk)
-*Oct 2005 - Mar 2009*
+*Oct 2005 - Mar 2009 · Full-time*
 
 - **Developed a Ruby domain-specific language** for regression testing of a remote work marketplace. Encapsulated browser interactions in reusable Watir and Selenium operations to separate test specifications from browser automation.
 
