@@ -35,10 +35,10 @@ Human agency and solidarity inform my approach to automation. I assess its impac
 
 - Sole developer of both platforms, from domain analysis and architecture to deployment.
 - **[Pulse](https://pulse.org.ua/)** · Designed an offline-first humanitarian aid system. Implemented AI extraction of structured data from invoices, receipts, delivery notes, handover forms, bank statements and identity documents. Converted contact details from images into database records.
-- **Automated payment recording** for unique invoice matches. Implemented review of stock entries before posting and field-level flags for uncertain document numbers.
-- Implemented incremental synchronisation with cursor pagination and bounded concurrency. Tested tenant isolation and deletion propagation. Integrated role-based access, WebAuthn, Whisper and seven MCP tools.
+  **Automated payment recording** for unique invoice matches. Implemented review of stock entries before posting and field-level flags for uncertain document numbers.
+  Implemented incremental synchronisation with cursor pagination and bounded concurrency. Tested tenant isolation and deletion propagation. Integrated role-based access, WebAuthn, Whisper and seven MCP tools.
 - **StrumOK** · A crowdfunding platform for local initiatives based on solidarity and collective action, with the potential to reach 1M+ active users. Conducted preliminary research and adapted an existing concept for the foundation. Designed the platform and built a billing system with LiqPay integration, recurring contributions, idempotent processing and reconciliation.
-- **Calibrated the AI spam classifier** on 90 labelled test inputs. At the selected threshold, it detected 36 of 37 spam cases and rejected none of the 45 genuine entries.
+  **Calibrated the AI spam classifier** on 90 labelled test inputs. At the selected threshold, it detected 36 of 37 spam cases and rejected none of the 45 genuine entries.
 
 ### Humanitarian Logistics Volunteer (Ukraine)
 *2022 - Present*
