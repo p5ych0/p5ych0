@@ -31,7 +31,7 @@ Human agency and solidarity inform my approach to automation. I assess its impac
 ## 💼 Employment History
 
 ### Software Engineer & Solutions Architect | OK FUND (Omriyana Kraina)
-*Sep 2025 - Present · Full-time*
+*Sep 2025 - Present · Part-time*
 
 - Sole developer of both platforms, from domain analysis and architecture to deployment.
 - **[Pulse](https://pulse.org.ua/)** · Designed an offline-first humanitarian aid system. Implemented AI extraction of structured data from invoices, receipts, delivery notes, handover forms, bank statements and identity documents. Converted contact details from images into database records.
@@ -43,7 +43,7 @@ Human agency and solidarity inform my approach to automation. I assess its impac
   **Calibrated the AI spam classifier** on 90 labelled test inputs. At the selected threshold, it detected 36 of 37 spam cases and rejected none of the 45 genuine entries.
 
 ### Humanitarian Logistics Volunteer | OK FUND (Omriyana Kraina)
-*Jul 2022 - Present · Volunteer*
+*Jul 2022 - Present · Part-time*
 
 - Coordinate aid deliveries to frontline communities in Ukraine. **Travelled more than 300,000 km on humanitarian missions.** Defined requirements for offline inventory tracking and handover records in Pulse.
 
