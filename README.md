@@ -15,6 +15,12 @@ I evaluate performance, resource efficiency and security together. In AI integra
 
 Human agency and solidarity inform my approach to automation. I assess its impact on the autonomy of teams and communities and the time available for learning, creative work and direct assistance.
 
+## Open Source PHP packages
+
+- [**Email Validator**](https://github.com/p5ych0/email-validator) · Spot repeat signups in Laravel while keeping the original email address for delivery. [Try four addresses](https://github.com/p5ych0/email-validator#run-the-four-address-example).
+- [**Laravel ID Obfuscator**](https://github.com/p5ych0/laravel-id-obfuscator) · Use short public IDs in URLs with scoped route model binding. Keep integer keys in Eloquent. [See a nested route](https://github.com/p5ych0/laravel-id-obfuscator#3-bind-a-scoped-route-and-authorize-the-result).
+- [**ID Obfuscator**](https://github.com/p5ych0/id-obfuscator) · Turn integer IDs into URL codes or printed serial numbers and decode them in PHP without a database lookup. [Try the PHP example](https://github.com/p5ych0/id-obfuscator#quick-start).
+
 ## 🛠️ Top Skills
 
 - **Backend** · PHP 8.4/8.5, Laravel 13, REST APIs, Composer packages, Node.js, Express, queues, WebSockets
